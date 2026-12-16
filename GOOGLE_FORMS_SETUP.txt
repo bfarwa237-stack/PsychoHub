@@ -1,0 +1,10 @@
+GOOGLE FORMS CONNECTION
+
+1. Create a Google Form for optional user feedback.
+2. Click Send and copy the responder link.
+3. On Windows PowerShell, set it for the current terminal session:
+   $env:GOOGLE_FORM_URL="PASTE_YOUR_GOOGLE_FORM_RESPONDER_URL_HERE"
+4. Start the app in that same PowerShell window:
+   python -m streamlit run app.py
+
+The app also has an internal feedback form. The Google Form link is optional and has not been pre-connected because the form must belong to you. A form response count is not the same as an app visitor count.
