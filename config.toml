@@ -2,7 +2,7 @@
 headless = true
 
 [theme]
-primaryColor = "#236b63"
-backgroundColor = "#fbfcfe"
-secondaryBackgroundColor = "#eef5f4"
-textColor = "#202b2a"
+primaryColor = "#e88ca8"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#fff0f5"
+textColor = "#202020"
